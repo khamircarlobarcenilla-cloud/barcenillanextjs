@@ -1,0 +1,29 @@
+.card {
+  max-width: 300px;
+  margin: 40px auto;   /* auto horizontally centers */
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #b92a2a;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(75, 72, 72, 0.1);
+  background-color: #6e1616;
+}
+
+
+.card img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  margin: 10px 0 5px;
+  font-size: 20px;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}
